@@ -1,0 +1,38 @@
+# Environment variables (CRITICAL - NEVER COMMIT)
+.env
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Hardhat
+cache/
+artifacts/
+typechain-types/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Project specific
+sensor_data.jsonl
+*.log
+
+# Build files
+dist/
+build/
+node_modules

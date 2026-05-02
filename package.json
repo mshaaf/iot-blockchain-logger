@@ -1,0 +1,16 @@
+{
+  "name": "iot-blockchain-logger",
+  "version": "1.0.0",
+  "description": "Tamper-proof IoT logging with blockchain",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}
